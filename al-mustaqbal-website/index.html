@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>المستقبل للألمنيوم | رأس الخيمة</title>
+<meta name="claude:search" content="A bilingual Arabic and English company website for an aluminium workshop. Visitors browse services, products and projects, slide open a glass door on the first screen, and prepare a WhatsApp enquiry. Navy and gold design.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="المستقبل للألمنيوم: تصنيع وتوريد وتركيب جميع أعمال الألمنيوم والزجاج في رأس الخيمة، الإمارات.">
+<link rel="icon" href="img/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#132339;--deep:#0d1a2c;--gold:#c59d55;--goldl:#e4c47f;--alu:#c6ccd3;--mist:#f2f3f5;--ink:#1b2533}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'IBM Plex Sans Arabic',sans-serif;background:#fff;color:var(--ink);line-height:1.85;font-size:17px}
+h1,h2,h3{font-family:Alexandria,'IBM Plex Sans Arabic',sans-serif;line-height:1.4}
+h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:18px}
+h3{font-size:19px;font-weight:500}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:96px 0}
+.btn{display:inline-block;padding:12px 26px;border:1px solid var(--gold);background:var(--gold);color:var(--deep);font-weight:600}
+.btn:hover{background:var(--goldl)}
+.btn.ghost{background:transparent;color:#fff}
+.btn.ghost:hover{background:#ffffff14}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff;border-bottom:2px solid var(--gold)}
+.bar{display:flex;align-items:center;gap:24px;height:74px}
+.brand{display:flex;align-items:center;gap:12px;margin-inline-end:auto;font-family:Alexandria,sans-serif;font-weight:700;line-height:1.3}
+.brand img{height:44px}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--goldl)}
+nav{display:flex;gap:24px;font-size:15px}
+nav a:hover{color:var(--goldl)}
+.lang,.menu{background:none;border:1px solid #ffffff55;color:#fff;padding:4px 14px}
+.menu{display:none}
+@media(max-width:900px){.bar{gap:10px}.menu{display:block}nav{display:none;position:absolute;top:74px;inset-inline:0;background:var(--deep);flex-direction:column;padding:16px 20px;gap:8px}nav.open{display:flex}}
+@media(max-width:400px){.brand small{display:none}.brand{font-size:14px}.brand img{height:36px}}
+</style>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><img src="img/logo.png" alt=""><span><span data-en="Al Mustaqbal Aluminium">المستقبل للألمنيوم</span><small data-en="Ras Al Khaimah, UAE">رأس الخيمة، الإمارات</small></span></a>
+  <nav id="nav">
+   <a href="#about" data-en="About">من نحن</a>
+   <a href="#services" data-en="Services">خدماتنا</a>
+   <a href="#products" data-en="Products">منتجاتنا</a>
+   <a href="#projects" data-en="Projects">مشاريعنا</a>
+   <a href="#contact" data-en="Contact">تواصل معنا</a>
+  </nav>
+  <button class="lang" id="lang" type="button">English</button>
+  <button class="menu" id="menu" type="button" aria-controls="nav" aria-expanded="false" data-en="Menu">القائمة</button>
+ </div>
+</header>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,68px);font-weight:700}
+.hero .motto{color:var(--goldl);font-family:Alexandria,sans-serif;font-size:20px;margin:14px 0}
+.hero p{max-width:46ch;color:var(--alu)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.window{border:10px solid #2c3440;outline:2px solid var(--alu);position:relative;aspect-ratio:1/1;overflow:hidden;direction:ltr}
+.window>img{width:100%;height:100%;object-fit:cover}
+.pane{position:absolute;top:0;bottom:0;width:50%;border:9px solid #2c3440;box-shadow:inset 0 0 0 2px var(--alu);background:linear-gradient(115deg,#9fc4e040 0 30%,#ffffff30 30% 38%,#6d92b340 38%);backdrop-filter:blur(2px);transform:translateX(calc(var(--open,0)*var(--dir)*88%));transition:transform .15s linear}
+.pane.l{left:0;--dir:-1}
+.pane.r{right:0;--dir:1}
+.pane::after{content:"";position:absolute;top:42%;height:16%;width:6px;background:var(--gold)}
+.pane.l::after{right:6px}.pane.r::after{left:6px}
+.slide{margin-top:18px;display:flex;align-items:center;gap:14px;font-size:15px;color:var(--alu)}
+.slide input{flex:1;accent-color:var(--gold)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:36px}}
+</style>
+<section class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <h1 data-en="Aluminium and glass, built to measure">ألمنيوم وزجاج يُصنع على قياس مشروعك</h1>
+   <p class="motto" data-en="Quality, precision, excellence">جودة .. دقة .. إبداع</p>
+   <p data-en="A specialised workshop in Ras Al Khaimah for the fabrication, supply and installation of all aluminium works.">ورشة متخصصة في رأس الخيمة لتصنيع وتوريد وتركيب جميع أعمال الألمنيوم.</p>
+   <div class="actions">
+    <a class="btn" href="#contact" data-en="Request a quote">اطلب عرض سعر</a>
+    <a class="btn ghost" href="#projects" data-en="See our projects">شاهد مشاريعنا</a>
+   </div>
+  </div>
+  <div>
+   <div class="window" id="window">
+    <img src="img/villa-night.jpg" alt="واجهة فيلا بزجاج وإطارات ألمنيوم">
+    <div class="pane l"></div><div class="pane r"></div>
+   </div>
+   <label class="slide"><span data-en="Slide to open">اسحب لفتح النافذة</span><input type="range" id="open" min="0" max="100" value="0"></label>
+  </div>
+ </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.vm{display:grid;grid-template-columns:1fr 1fr;margin-top:64px;border-block:1px solid var(--alu)}
+.vm>div{padding:32px 0}
+.vm>div+div{border-inline-start:1px solid var(--alu);padding-inline-start:40px}
+.vm>div:first-child{padding-inline-end:40px}
+.vm h3{color:#8a6a28;margin-bottom:8px}
+@media(max-width:800px){.two,.vm{grid-template-columns:1fr;gap:32px}.vm{gap:0}.vm>div+div{border-inline-start:0;border-top:1px solid var(--alu);padding-inline:0}.vm>div:first-child{padding-inline-end:0}}
+</style>
+<section id="about">
+ <div class="wrap">
+  <div class="two">
+   <div>
+    <h2 data-en="About us">من نحن</h2>
+    <p data-en="Al Mustaqbal Aluminium is a specialised workshop in the fabrication, supply and installation of all aluminium works, based in Ras Al Khaimah, UAE. With years of experience and a professional team, we adopt the latest technologies in the industry.">المستقبل للألمنيوم هي ورشة متخصصة في تصنيع وتوريد وتركيب جميع أعمال الألمنيوم، مقرها في إمارة رأس الخيمة. تتميز بخبرة طويلة وفريق عمل محترف يواكب أحدث التقنيات في هذا المجال.</p>
+   </div>
+   <img src="img/workshop.jpg" alt="مبنى بواجهة ألمنيوم وزجاج">
+  </div>
+  <div class="vm">
+   <div><h3 data-en="Our vision">رؤيتنا</h3><p data-en="To be the first choice in aluminium works in Ras Al Khaimah and the UAE.">أن نكون الخيار الأول في مجال أعمال الألمنيوم في إمارة رأس الخيمة ودولة الإمارات.</p></div>
+   <div><h3 data-en="Our mission">رسالتنا</h3><p data-en="To provide innovative, high-quality aluminium solutions delivered on time, to our clients' satisfaction.">تقديم حلول ألمنيوم مبتكرة بجودة عالية وتسليم في الوقت المحدد، مع تحقيق رضا عملائنا.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#services{background:var(--mist)}
+.svc{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;margin-top:28px}
+.tabs{display:flex;flex-direction:column}
+.tabs button{background:none;border:0;border-bottom:1px solid var(--alu);text-align:start;padding:18px 16px;font-family:Alexandria,'IBM Plex Sans Arabic',sans-serif;font-size:18px}
+.tabs button[aria-pressed=true]{background:var(--navy);color:var(--goldl)}
+.svc figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border:8px solid #2c3440}
+@media(max-width:800px){.svc{grid-template-columns:1fr}.svc figure{order:-1}}
+</style>
+<section id="services">
+ <div class="wrap">
+  <h2 data-en="Our services">خدماتنا</h2>
+  <div class="svc">
+   <div class="tabs" id="tabs">
+    <button type="button" aria-pressed="true" data-img="doors" data-en="Aluminium doors and windows">الأبواب والنوافذ الألمنيوم</button>
+    <button type="button" aria-pressed="false" data-img="facades" data-en="Glass and aluminium facades">واجهات الزجاج والألمنيوم</button>
+    <button type="button" aria-pressed="false" data-img="kitchens" data-en="Aluminium kitchens and cabinets">المطابخ والدواليب</button>
+    <button type="button" aria-pressed="false" data-img="partitions" data-en="Partitions and interior works">القواطع والأعمال الداخلية</button>
+    <button type="button" aria-pressed="false" data-img="custom" data-en="Custom-made solutions">الأعمال الخاصة حسب الطلب</button>
+   </div>
+   <figure><img id="svcimg" src="img/doors.jpg" alt=""></figure>
+  </div>
+ </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:28px}
+.grid button{border:0;background:none;text-align:start}
+.grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:4px solid var(--gold)}
+.grid span{display:block;padding-top:10px;font-weight:600}
+dialog{border:8px solid #2c3440;background:var(--deep);color:#fff;width:min(900px,94vw);margin:auto}
+dialog::backdrop{background:#000c}
+dialog img{width:100%}
+dialog div{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;align-items:center}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr;gap:14px}}
+</style>
+<section id="products">
+ <div class="wrap">
+  <h2 data-en="Our products">منتجاتنا</h2>
+  <div class="grid" id="grid">
+   <button type="button"><img src="img/doors.jpg" alt="" loading="lazy"><span data-en="Doors and windows">أبواب ونوافذ ألمنيوم</span></button>
+   <button type="button"><img src="img/facades.jpg" alt="" loading="lazy"><span data-en="Glass facades">واجهات زجاجية</span></button>
+   <button type="button"><img src="img/kitchens.jpg" alt="" loading="lazy"><span data-en="Aluminium kitchens">مطابخ ألمنيوم</span></button>
+   <button type="button"><img src="img/partitions.jpg" alt="" loading="lazy"><span data-en="Internal partitions">فواصل داخلية</span></button>
+   <button type="button"><img src="img/pergolas.jpg" alt="" loading="lazy"><span data-en="Pergolas and shades">مظلات وبرجولات</span></button>
+   <button type="button"><img src="img/custom.jpg" alt="" loading="lazy"><span data-en="Custom works">أعمال خاصة</span></button>
+   <button type="button"><img src="img/villa-a.jpg" alt="" loading="lazy"><span data-en="Private villas">الفلل الخاصة</span></button>
+   <button type="button"><img src="img/villa-b.jpg" alt="" loading="lazy"><span data-en="Villa facades">واجهات الفلل</span></button>
+  </div>
+ </div>
+</section>
+<dialog id="box"><img id="boximg" alt=""><div><strong id="boxtitle"></strong><form method="dialog"><button class="btn" data-en="Close">إغلاق</button></form></div></dialog>
+
+<style>
+.why{background:var(--navy);color:#fff}
+.panes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:#2c3440;border:8px solid #2c3440;margin-top:28px}
+.panes div{background:var(--navy);padding:34px 28px}
+.panes h3{color:var(--goldl)}
+.panes p{color:var(--alu);font-size:15px}
+@media(max-width:800px){.panes{grid-template-columns:1fr}}
+</style>
+<section class="why">
+ <div class="wrap">
+  <h2 data-en="Why choose Al Mustaqbal?">لماذا تختار المستقبل للألمنيوم؟</h2>
+  <div class="panes">
+   <div><h3 data-en="High quality">جودة عالية</h3><p data-en="Care in every detail, from fabrication to installation.">عناية بالتفاصيل من التصنيع حتى التركيب.</p></div>
+   <div><h3 data-en="Experience and expertise">خبرة وكفاءة</h3><p data-en="Long experience in aluminium works.">خبرة طويلة في أعمال الألمنيوم.</p></div>
+   <div><h3 data-en="On-time delivery">التزام بالمواعيد</h3><p data-en="We deliver on the agreed date.">نسلّم في الوقت المحدد.</p></div>
+   <div><h3 data-en="Competitive prices">أسعار تنافسية</h3><p data-en="Fair pricing for the specification you choose.">سعر مناسب للمواصفات التي تختارها.</p></div>
+   <div><h3 data-en="Professional team">فريق عمل محترف</h3><p data-en="Trained fitters who keep up with current techniques.">فنيون يواكبون أحدث التقنيات.</p></div>
+   <div><h3 data-en="Innovative solutions">حلول مبتكرة</h3><p data-en="Designs adapted to your space and need.">تصاميم تناسب مساحتك واحتياجك.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.proj img{width:100%;height:100%;object-fit:cover}
+.proj .wide{grid-column:1/-1}
+.site{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.site img{width:100%;aspect-ratio:3/4;object-fit:cover}
+@media(max-width:700px){.proj,.site{grid-template-columns:1fr}}
+</style>
+<section id="projects">
+ <div class="wrap">
+  <h2 data-en="Our projects">مشاريعنا</h2>
+  <p data-en="We are proud to have completed numerous projects in Ras Al Khaimah and across the UAE.">نفخر بتنفيذ العديد من المشاريع الناجحة في رأس الخيمة والإمارات.</p>
+  <div class="proj">
+   <img class="wide" src="img/project-villa.jpg" alt="فيلا بواجهة زجاجية" loading="lazy">
+   <img src="img/project-glass.jpg" alt="مبنى بواجهة زجاجية زرقاء" loading="lazy">
+   <img src="img/project-fins.jpg" alt="مبنى بكاسرات شمس عمودية" loading="lazy">
+  </div>
+  <div class="site">
+   <img src="img/install-facade.jpg" alt="تركيب لوح زجاج في واجهة" loading="lazy">
+   <img src="img/install-indoor.jpg" alt="تركيب قاطع زجاجي داخلي" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<style>
+#contact{background:var(--deep);color:#fff;padding-bottom:0}
+#contact .two{align-items:start;padding-bottom:64px}
+.info p{margin-bottom:14px;color:var(--alu)}
+.info a{color:#fff;display:inline-block;direction:ltr}
+.info a:hover{color:var(--goldl)}
+.quote{display:grid;gap:14px}
+.quote label{display:grid;gap:4px;font-size:15px}
+.quote input,.quote select,.quote textarea{background:#fff;color:var(--ink);border:2px solid var(--alu);padding:10px 12px;width:100%}
+#err{color:#ffb4a8;min-height:1.6em}
+.rak{width:100%;max-height:300px;object-fit:cover}
+footer{background:var(--deep);color:var(--alu);text-align:center;padding:28px 20px;border-top:2px solid var(--gold)}
+footer strong{display:block;color:var(--goldl);font-family:Alexandria,sans-serif;font-size:20px}
+</style>
+<section id="contact">
+ <div class="wrap two">
+  <div class="info">
+   <h2 data-en="Contact us">تواصل معنا</h2>
+   <p data-en="Ras Al Khaimah, United Arab Emirates">رأس الخيمة، الإمارات العربية المتحدة</p>
+   <p><a href="tel:+971509712921">+971 50 971 2921</a><br><a href="tel:+971509794978">050 979 4978</a><br><a href="tel:+971555234187">055 523 4187</a></p>
+   <p><a href="mailto:info@almustaqbalaluminium.ae">info@almustaqbalaluminium.ae</a></p>
+  </div>
+  <form class="quote" id="quote" novalidate>
+   <label><span data-en="Your name">الاسم</span><input id="qname" autocomplete="name"></label>
+   <label><span data-en="Service">الخدمة المطلوبة</span><select id="qsvc">
+    <option data-en="Doors and windows">أبواب ونوافذ</option><option data-en="Facades">واجهات زجاجية</option><option data-en="Kitchens and cabinets">مطابخ ودواليب</option><option data-en="Partitions">قواطع داخلية</option><option data-en="Pergolas and shades">مظلات وبرجولات</option><option data-en="Custom work">عمل خاص</option></select></label>
+   <label><span data-en="Project details (location, approximate sizes)">تفاصيل المشروع (الموقع، المقاسات التقريبية)</span><textarea id="qmsg" rows="4"></textarea></label>
+   <p id="err" aria-live="polite"></p>
+   <button class="btn" type="submit" data-en="Send via WhatsApp">أرسل عبر واتساب</button>
+   <a id="walink" target="_blank" rel="noopener" hidden data-en="If WhatsApp did not open, tap here">إذا لم يفتح واتساب اضغط هنا</a>
+  </form>
+ </div>
+ <img class="rak" src="img/rak.jpg" alt="قلعة على تل في رأس الخيمة" loading="lazy">
+</section>
+<footer><strong data-en="Together, we build a better future">معاً نبني مستقبلاً أجمل</strong><span data-en="Al Mustaqbal Aluminium">المستقبل للألمنيوم</span></footer>
+
+<script>
+const WHATSAPP='971509712921';
+const $=id=>document.getElementById(id);
+const items=[...document.querySelectorAll('[data-en]')];
+items.forEach(e=>e.dataset.ar=e.textContent);
+let lang='ar';
+function setLang(l){
+  lang=l;items.forEach(e=>e.textContent=e.dataset[l]);
+  document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+  $('lang').textContent=l==='ar'?'English':'العربية';$('err').textContent='';
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+$('lang').onclick=()=>setLang(lang==='ar'?'en':'ar');
+try{if(localStorage.getItem('lang')==='en')setLang('en')}catch(e){}
+
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+$('nav').onclick=()=>{$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)};
+
+const setOpen=v=>$('window').style.setProperty('--open',v/100);
+$('open').oninput=e=>{touched=true;setOpen(e.target.value)};
+let touched=false;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const t0=performance.now()+600;
+  requestAnimationFrame(function step(t){
+    if(touched)return;
+    const k=Math.min(Math.max((t-t0)/1600,0),1),v=(1-Math.pow(1-k,3))*80;
+    $('open').value=v;setOpen(v);if(k<1)requestAnimationFrame(step);
+  });
+}else{$('open').value=80;setOpen(80)}
+
+$('tabs').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  [...$('tabs').children].forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $('svcimg').src='img/'+b.dataset.img+'.jpg';$('svcimg').alt=b.textContent;
+};
+$('grid').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  $('boximg').src=b.querySelector('img').src;$('boxtitle').textContent=b.textContent.trim();$('box').showModal();
+};
+$('quote').onsubmit=e=>{
+  e.preventDefault();
+  const name=$('qname').value.trim(),msg=$('qmsg').value.trim();
+  if(!name||!msg){$('err').textContent=lang==='ar'?'اكتب اسمك وتفاصيل المشروع أولاً.':'Enter your name and project details first.';return}
+  $('err').textContent='';
+  const svc=$('qsvc').selectedOptions[0].textContent;
+  const text=lang==='ar'?`السلام عليكم، أنا ${name}\nالخدمة: ${svc}\n${msg}`:`Hello, I am ${name}\nService: ${svc}\n${msg}`;
+  const url='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(text);
+  $('walink').href=url;$('walink').hidden=false;window.open(url,'_blank','noopener');
+};
+</script>
+</body>
+</html>
